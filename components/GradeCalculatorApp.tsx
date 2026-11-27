@@ -583,7 +583,10 @@ function ResultsPanel({
             </div>
             <Progress value={Math.min(100, req)} className="h-2" />
             {prediction.statusText && (
-              <Badge variant="secondary" className="mt-1">
+              <Badge
+                variant="secondary"
+                className="mt-1 whitespace-normal h-auto py-1 px-3 text-center leading-snug max-w-full"
+              >
                 {prediction.statusText}
               </Badge>
             )}
