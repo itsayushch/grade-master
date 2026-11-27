@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GradeMaster BS
+
+A grade calculator, eligibility checker, and target score predictor for **IIT Madras BS in Data Science** and **BS in Electronic Systems** courses.
+
+## Features
+
+- **Multi-Program & Level Support**: Covers Foundation, Diploma (Programming, Data Science, Electronic Systems), and Degree level courses across both `BS_DS` and `BS_ES`.
+- **Target Score Predictor**: Leave the End Term score blank to see the minimum End Term marks needed for grades `S` through `E` at a glance, along with Quiz 2 what-if scenarios.
+- **Final Grade Calculator**: Enter your End Term score to calculate total marks (`T`), letter grade, grade points, bonus additions, and an itemized formula breakdown highlighting the winning formula branch.
+- **Eligibility Verification**: Surfaces course-specific eligibility rules and warnings (such as minimum quiz/OPPE/End Term requirements).
+- **Responsive & Persistent UI**: Built with `shadcn/ui` and Tailwind CSS, featuring synchronized numeric inputs and sliders, dark/light theme toggle (dark by default), a sticky mobile live-summary bar, and automatic `localStorage` persistence.
+
+## Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router, Turbopack)
+- **UI**: [React 19](https://react.dev/), [Tailwind CSS v4](https://tailwindcss.com/), [shadcn/ui](https://ui.shadcn.com/), [Lucide Icons](https://lucide.dev/)
+- **Language & Tooling**: TypeScript, ESLint, [Bun](https://bun.sh/)
+
+## Project Structure
+
+```text
+├── app/
+│   ├── globals.css          # Tailwind v4 setup and light/dark OKLCH theme tokens
+│   ├── layout.tsx           # Root layout, Geist fonts, metadata, TooltipProvider
+│   └── page.tsx             # Dynamic client entry point
+├── components/
+│   ├── GradeCalculatorApp.tsx
+│   └── ui/                  # shadcn/ui primitives
+└── lib/
+    ├── courses-data.ts      # Course schemas, components, formulas, eligibility rules
+    ├── grading-engine.ts    # Grade scale & End Term target prediction logic
+    └── utils.ts             # Class name helpers
+```
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and start the development server:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+bun install
+bun run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `bun run dev` | Start the Next.js development server |
+| `bun run build` | Build the production bundle |
+| `bun run start` | Start the production server |
+| `bun run lint` | Run ESLint |
 
-## Learn More
+## Disclaimer & Credits
 
-To learn more about Next.js, take a look at the following resources:
+Calculations are based on the official IITM BS Grading Document.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by **Ayush Chowdhury**.
