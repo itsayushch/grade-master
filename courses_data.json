@@ -1,0 +1,515 @@
+[
+  {
+    "name": "Mathematics for data science 1",
+    "code": "MA1001",
+    "level": "Foundation",
+    "raw_heading": "1. Mathematics for data science 1 (MA1001)",
+    "formula": "T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "1. Mathematics for data science 1 \n (MA1001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term: January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam \n T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2)"
+  },
+  {
+    "name": "English 1",
+    "code": "HS1001",
+    "level": "Foundation",
+    "raw_heading": "2. English 1 (HS1001)",
+    "formula": "T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "2. \n English 1 \n (HS1001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "Computational Thinking",
+    "code": "CS1001",
+    "level": "Foundation",
+    "raw_heading": "3. Computational Thinking (CS1001)",
+    "formula": "T = max (0.6F + 0.3max(Qz1, Qz2),  0.45F + 0.25Qz1 + 0.3Qz2)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "3. \n Computational Thinking \n (CS1001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "Statistics for data science 1",
+    "code": "MA1002",
+    "level": "Foundation",
+    "raw_heading": "4. Statistics for data science 1 (MA1002)",
+    "formula": "T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2) + Bonus marks for Extra activity - capped to 5",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "4. \n Statistics for data science 1 \n (MA1002) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "Mathematics for data science 2",
+    "code": "MA1003",
+    "level": "Foundation",
+    "raw_heading": "5. Mathematics for data science 2 (MA1003)",
+    "formula": "T = max(0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2) + B — capped to 100.",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "5. \n Mathematics for data science 2 \n (MA1003) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "English 2",
+    "code": "HS1002",
+    "level": "Foundation",
+    "raw_heading": "6. English 2 (HS1002)",
+    "formula": "T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "6. \n English 2 \n (HS1002) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "Programming in Python",
+    "code": "CS1002",
+    "level": "Foundation",
+    "raw_heading": "7 . Programming in Python (CS1002)",
+    "formula": "T = 0.15Qz1+ 0.4F+ 0.25 max(PE1, PE2) + 0.2 min(PE1, PE2) | OPE1/ OPE2 ET T Grade Possibilities for student 1. Absent/ In eligible Absent/ In eligible - U Repeat the course. 2. Absent Present >=35 I_OP Complete OPPE alone in next term;Both oppes will be scheduled. GA, quiz and ET marks will be carried over OR Repeat the entire course 3. <35 U Repeat the entire course 4 Present score< 40/100 Present >=40 I_OP Complete OPE alone in next term, Both oppes will be scheduled. GA, quiz and ET marks will be carried over OR Repeat the entire course 5 <40 U Repeat the entire course 6 Absent - I_BOTH Complete ET and OPE in next term, Both oppes will be scheduled. GA and quiz marks will be carried over OR Repeat the entire course 7 Present Score > =40/100 Absent - I Complete ET alone in next term; OPPE will NOT be scheduled. GA, quiz and OPPE marks will be carried over OR Repeat the entire course 8 Present Grade as per the Total score T | 8 Present Grade as per the Total score T | Grade as per the Total score T",
+    "eligibility": "Eligibility for Bonus: | Eligibility criteria for writing OPPE1 | Eligibility criteria for writing OPPE2 | Eligibility to appear for the end term exam is as follows: | Eligibility to obtain the final course grade: Both the conditions below should be satisfied. | Eligibility to obtain the final course grade:",
+    "text_sample": "7 \n . \n Programming in Python (CS1002) \n Academic policies \n 1. In each programming assignment, be it any course or any OPPE,  taking help from LLMs (e.g. ChatGPT, Gemini) partially or completely is considered plagiarism. \n 2. Unless explicitly permitted, do not use LLMs. Using LLMs is considered a violation of honour code. \n 2. Unless explicitly permitted, \n do not use \n LLMs. Using LLMs is considered a violation of honour code. \n 3. Students can discuss and learn from each other but the assignments are expected to be done individually based on their understanding. \n Quiz 1: November  15 2026           Quiz 2: No Quiz        End term:  January 10 2027 \n OPPE1: Sunday, November 22, 2026 OPPE2: Sunday, January 3, 2027 \n OPPE1: Sunday, November 22, 2026 \n OPPE2: \n Sunday, January 3, 2027"
+  },
+  {
+    "name": "Statistics for data science 2",
+    "code": "MA1004",
+    "level": "Foundation",
+    "raw_heading": "8. Statistics for data science 2 (MA1004)",
+    "formula": "T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2) + Bonus marks for Extra activity - capped to 5",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "8. \n Statistics for data science 2 \n (MA1004) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026        End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score for eligible students is as follows: \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "Machine Learning Foundations (DS Diploma)",
+    "code": "CS2004",
+    "level": "Diploma",
+    "raw_heading": "1. Machine Learning Foundations (DS Diploma)  (CS2004)",
+    "formula": "The calculation of Final course score is proposed as follows: | T = max (0.6F + 0.3max(Qz1, Qz2), 0.45F + 0.25Qz1 + 0.3Qz2)+BONUS",
+    "eligibility": "Eligibility to attend final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 and attending at least one of the 2 quizzes in the center . | Eligibility to attend final exam: | Eligibility to get the final course grade: Attending the end sem exam | Eligibility to get the final course grade:",
+    "text_sample": "1. Machine Learning Foundations (DS Diploma)  (CS2004) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026        End term:  January 10 2027 \n Above to be attended in person at designated centers. \n Eligibility to attend final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 and attending at least one of the 2 quizzes in the center . \n Eligibility to attend final exam: \n Average of the best 5 out of the first 7 \n weekly assignment scores >= 40/100 and attending at least one of the 2 quizzes in the center \n . \n Eligibility to get the final course grade: Attending the end sem exam \n Eligibility to get the final course grade: \n Attending the end sem exam \n Bonus \n We will ask one or more hard questions in each of the quizzes and the end-term. These will show up as zero-mark questions in the actual exam. Students who correctly answer this will be awarded bonus marks out of the T-score. All bonus questions together count towards a maximum of 5 marks in the T-score. The exact number of bonus questions and its contribution to the T-score will be left to the discretion of the instructors. \n We will ask one or more hard questions in each of the quizzes and the end-term. These will show up as zero-mark questions in the actual exam. Students who correctly answer this will be awarded bonus marks out of the T-score. \n All bonus questions together count towards a maximum of 5 marks in the T-score."
+  },
+  {
+    "name": "Machine Learning Techniques (Diploma in DS)",
+    "code": "CS2007",
+    "level": "Diploma",
+    "raw_heading": "2. Machine Learning Techniques (Diploma in DS) (CS2007)",
+    "formula": "T = 0.05 GAA + max (0.6F + 0.25max(Qz1, Qz2), 0.4F + 0.25Qz1 + 0.3Qz2) | T = 0.05 GAA + max (0.6F + 0.25max(Qz1, Qz2),",
+    "eligibility": "Eligibility to attend the end term exam: Average of the best 5 out of the first 7 weekly assessments (objective) scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to attend the end term exam: | Eligibility to get the course grade: Attending the end sem exam | Eligibility to get the course grade:",
+    "text_sample": "2. Machine Learning Techniques (Diploma in \n DS) \n (CS2007) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to attend the end term exam: Average of the best 5 out of the first 7 weekly assessments (objective) scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to attend the end term exam: \n Average of the best 5 out of the first 7 \n weekly assessments (objective) scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get the course grade: Attending the end sem exam \n Eligibility to get the course grade: \n Attending the end sem exam \n GAA = Average score in First 10 weekly graded assignments \n GAA = \n Average score in First 10 weekly graded assignments"
+  },
+  {
+    "name": "Machine Learning Pr actice (Diploma in DS)",
+    "code": "CS2008",
+    "level": "Diploma",
+    "raw_heading": "3. Machine Learning Pr actice (Diploma in DS) (CS2008)",
+    "formula": "Total course score T = 0.05 GAA + 0.40 F + 0.20 OPPE1 + 0.20 OPPE2 + 0.15 KA | T = 0.05 GAA + 0.40 F + 0.20 OPPE1 + 0.20 OPPE2 + 0.15 KA | OPE1/OPE2 ET T Grade Next steps 1. Absent/In eligible Absent/In eligible - U Repeat the entire course 2. Absent (OPE1 and OPE2=0) Present >=35 I_OP Complete OPE alone in next term, Both OPPEs will be scheduled. GA, quiz and ET marks will be carried over OR Repeat the entire course 3. <35 U Repeat the entire course 4 Present score< 40/100 Present >=40 I_OP Redo OPE alone next term. Both OPPE will be scheduled, GA, quiz and ET marks will be carried over OR Repeat the entire course 5 <40 U Repeat the entire course 6 Absent - I_BOTH Redo End term exam and OPE alone in next term. Both OPPE will be scheduled for you. GA, quiz will be carried over OR Repeat the entire course 7 Present Score > =40/100 Absent - I Complete ET alone in next term, OPPE will NOT be scheduled; GA, quiz and OPPE marks will be carried over OR Repeat the entire course 8 Present Grade as per the Total score T | 8 Present Grade as per the Total score T | Grade as per the Total score T",
+    "eligibility": "Eligibility to attend the end term exam: Average of the best 5 out of the 7 weekly assessments (objective and programming) scores >= 40/100 | Eligibility to attend the end term exam: | Eligibility to get the course grade: Attending the end sem exam AND one programming exam with score in programming exam >= 40/100 | Eligibility to get the course grade: | Eligibility to appear for the OPPE 1:",
+    "text_sample": "3. Machine Learning Pr \n actice (Diploma in DS) \n (CS2008) \n Quiz 1: No Quiz 1 Quiz 2: No Quiz 2 End term:  January 10 2027 \n Quiz 1: No Quiz 1 \n Quiz 2: No Quiz 2 \n End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to attend the end term exam: Average of the best 5 out of the 7 weekly assessments (objective and programming) scores >= 40/100 \n Eligibility to attend the end term exam: \n Average of the best 5 out of the 7 \n weekly assessments (objective and programming) scores >= 40/100 \n Eligibility to get the course grade: Attending the end sem exam AND one programming exam with score in programming exam >= 40/100 \n Eligibility to get the course grade: \n Attending the end sem exam AND one programming exam with score in programming exam >= 40/100"
+  },
+  {
+    "name": "Business Data managem ent (DS Diploma)",
+    "code": "MS2001",
+    "level": "Diploma",
+    "raw_heading": "4. Business Data managem ent (DS Diploma) (MS2001)",
+    "formula": "The calculation of Final course score is proposed as follows: | T = 0.05 GAA + max (0.6F + 0.25max(Qz1, Qz2), 0.4F + 0.25Qz1 + 0.3Qz2) | T = 0.05 GAA + max (0.6F + 0.25max(Qz1, Qz2),",
+    "eligibility": "Eligibility to attend final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 and attending at least one of the 2 quizzes in the center | Eligibility to attend final exam: | Eligibility to get the final course grade: Attending the end sem exam | Eligibility to get the final course grade:",
+    "text_sample": "4. Business Data managem \n ent (DS Diploma) \n (MS2001) \n Quiz 1: November  15 2026            Quiz 2: December 5 2026    End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to attend final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 and attending at least one of the 2 quizzes in the center \n Eligibility to attend final exam: \n Average of the best 5 out of the first 7 \n weekly assignment scores >= 40/100 and attending at least one of the 2 quizzes in the center \n Eligibility to get the final course grade: Attending the end sem exam \n Eligibility to get the final course grade: \n Attending the end sem exam \n The calculation of Final course score is proposed as follows: \n GAA = Average score in First 9 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted)"
+  },
+  {
+    "name": "Business Analytics (Diploma in DS)",
+    "code": "MS2002",
+    "level": "Diploma",
+    "raw_heading": "5. Business Analytics (Diploma in DS) (MS2002)",
+    "formula": "So you have to score >=10/40 in the Final exam score AND get Total score >= 40/100. If either | Final course score T = Qz + A + F",
+    "eligibility": "Eligibility to take the final exam: | Eligibility to get final course grade: Attending the end term exam AND End term exam score F >=10/40 | Eligibility to get final course grade:",
+    "text_sample": "5. \n Business Analytics \n (Diploma in DS) \n (MS2002) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n There will be no regular weekly graded assignments being designed for this course. Instead there are 3 course assignments. \n Eligibility to take the final exam: \n You should have submitted at least 1 of the 3 assignments AND attended one of the two quizzes. \n Eligibility to get final course grade: Attending the end term exam AND End term exam score F >=10/40 \n Eligibility to get final course grade: \n Attending the end term exam AND End term exam score F >=10/40 \n So you have to score >=10/40 in the Final exam score AND get Total score >= 40/100. If either \n one condition is not satisfied, then you will not get a pass grade in the course and but you will get U grade. \n 40 marks : In center quiz - 20 marks (Qz)"
+  },
+  {
+    "name": "Tools in Data Science (Diploma in DS)",
+    "code": "SE2002",
+    "level": "Diploma",
+    "raw_heading": "6. Tools in Data Science (Diploma in DS) (SE2002)",
+    "formula": "",
+    "eligibility": "",
+    "text_sample": "6. \n Tools in Data Science (Diploma in DS) (SE2002)"
+  },
+  {
+    "name": "P rogramming Data structures and algorithms using Python (PDSA) - Diploma in Programming",
+    "code": "CS2002",
+    "level": "Diploma",
+    "raw_heading": "7. P rogramming Data structures and algorithms using Python (PDSA) - Diploma in Programming (CS2002)",
+    "formula": "T = 0.05GAA + 0.2OP + 0.45F + max (0.2max(Qz1, Qz2), (0.10Qz1+0.20Qz2 )) | T = 0.05GAA + 0.2OP +",
+    "eligibility": "Eligibility for attending end sem exams: Average of the best 5 out of the first 7 weekly assessments (objective and programming) scores >= 40/100 AND attending at least one of the 2 quizzes in the centre | Eligibility for attending end sem exams: | Eligibility to get the final course grade: Attendance in the End sem exam | Eligibility to get the final course grade:",
+    "text_sample": "7. \n P \n rogramming Data structures and algorithms using Python (PDSA) - Diploma in Programming \n (CS2002) \n Weekly assignments: Mix of autograded assignment and Programming assignments \n Weekly assignments: \n Mix of autograded assignment and Programming assignments \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n 1 programming exam of 120 minutes duration - Online remote proctored - (20th Dec or Jan 3rd will be allocated prior) (If you are absent for the OPPE, then Repeat OPPE will NOT be provided in the next term as this does not impact passing the course, only total course  score) \n 1 programming exam of 120 minutes duration \n - Online remote proctored - \n (20th Dec or Jan 3rd will be allocated prior) \n (If you are absent for the OPPE, then Repeat OPPE will NOT be provided in the next term as this does not impact passing the course, only total course  score) \n A2: Average of GrPA scores in week 2"
+  },
+  {
+    "name": "Database management s ystem (DBMS) - Diploma in Programming",
+    "code": "CS2001",
+    "level": "Diploma",
+    "raw_heading": "8. Database management s ystem (DBMS) - Diploma in Programming  (CS2001)",
+    "formula": "T = 0.03GAA2 + 0.02GAA3 + 0.2 OPPE + 0.45F + max (0.2max(Qz1, Qz2), (0.10Qz1+0.20Qz2 )) | OPE ET T Grade 1. Absent/In eligible Absent/In eligible - U Repeat the course. 2. Absent Present >=35 I_OP Complete OPE alone in next term (only one oppe in this course) GA, quiz and ET marks will be carried over OR Repeat the entire course 3. <35 U Repeat the entire course 4 Present score< 35/100 OR Python-DB question Incorrect. Present >=40 I_OP Complete OPE alone in next term (only one oppe in this course) GA, quiz and ET marks will be carried over OR Repeat the entire course 5 <40 U Repeat the entire course 6 Absent - I_BOTH Complete ET exam and OPE in next term, (only one oppe in this course) GA and quiz marks will be carried over OR Repeat the entire course 7 Present Score > = 35/100 AND Python-DB question correct. Absent - I Complete ET alone in next term; GA, quiz and OPPE marks will be carried over OR Repeat the entire course 8 Present Actual grade Grade as per the Total score T | 8 Present Actual grade Grade as per the Total score T | Grade as per the Total score T",
+    "eligibility": "Eligibility to write end term exam: Average of the best 5 out of the first 7 weekly assessments scores >= 40/100 AND attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade:",
+    "text_sample": "8. \n Database \n management s \n ystem (DBMS) - Diploma in Programming  (CS2001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of the best 5 out of the first 7 weekly assessments scores >= 40/100 AND attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 \n weekly assessments scores >= 40/100 AND attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: \n Attending the End sem exam AND scoring a minimum of 35% in the OPE (overall) AND Getting the question based on Python-DB connectivity correct is mandatory to get the course grade. \n Attending the \n End sem exam \n AND"
+  },
+  {
+    "name": "Applica tion developm ent - 1 (Diploma in programming) ( CS200 3)",
+    "code": "",
+    "level": "Diploma",
+    "raw_heading": "9. Applica tion developm ent - 1 (Diploma in programming) ( CS200 3)",
+    "formula": "Final course score T = 0.05 GLA + max (0.6F + 0.25max(Qz1, Qz2), 0.4F + 0.25Qz1 + 0.3Qz2) | Final course score | T = 0.05 GLA + max (0.6F + 0.25max(Qz1, Qz2),",
+    "eligibility": "Eligibility to write end term exam: Average of the best 5 out of the first 7 weekly assessments (objective) scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "9. Applica \n tion developm \n ent - 1 (Diploma in programming) \n ( \n CS200 \n 3) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of the best 5 out of the first 7 weekly assessments (objective) scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 \n weekly assessments (objective) scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the"
+  },
+  {
+    "name": "Programming concepts using Ja va (Diploma in program ming)",
+    "code": "CS2005",
+    "level": "Diploma",
+    "raw_heading": "10. Programming concepts using Ja va (Diploma in program ming) (CS2005)",
+    "formula": "T = 0.05GAA + 0.2 of Max(PE1,PE2 ) + 0.45F + max (0.2max(Qz1, Qz2), (0.10Qz1+0.20Qz2 )) + (Bonus) 0.10 of Min(PE1,PE2) | T = 0.05GAA + 0.2 | OPE1/OPE2 ET T Grade 1. Absent/In eligible Absent/In eligible - U 2. Absent (PE1 and PE2=0) Present >=35 I_OP Complete OPE alone in next term, GA, quiz and ET marks will be carried over OR Repeat the entire course 3. <35 U Repeat the entire course 4 Present score< 30/100 Present >=40 I_OP Redo OPE alone in next term, GA, quiz and ET marks will be carried over OR Repeat the entire course 5 <40 U Repeat the entire course 6 Absent - I_BOTH Redo End term exam and OPE alone in next term. GA, quiz will be carried over. OR Repeat the entire course 7 Present Score > =30/100 Absent - I Complete ET alone in next term; OPPE will NOT be scheduled. GA, quiz and OPPE marks will be carried over OR Repeat the entire course 8 Present Grade as per the Total score T | 8 Present Grade as per the Total score T | Grade as per the Total score T",
+    "eligibility": "Eligibility to appear for the OPPE 1: | Eligibility to appear for the OPPE 2: | Eligibility to attend the end term exam: Average of the best 5 out of the first 7 weekly assessments (objective and programming) scores >= 40/100 and attending at least one of the 2 quizzes in the center . | Eligibility to attend the end term exam: | Eligibility to get the course grade: Attending the end term exam AND one programming exam with a minimum score of 30 %. | Eligibility to get the course grade:",
+    "text_sample": "10. \n Programming concepts using Ja \n va (Diploma in program \n ming) \n (CS2005) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n A2: Average of GrPA scores in week 2 \n A3: Average of GrPA scores in week 3 \n A4: Average of GrPA scores in week 4 \n A5: Average of GrPA scores in week 5 \n A6: Average of GrPA scores in week 6 \n A7: Average of GrPA scores in week 7 \n A8: Average of GrPA scores in week 8 \n Eligibility to appear for the OPPE 1:"
+  },
+  {
+    "name": "System commands (Diploma in programming)",
+    "code": "SE2001",
+    "level": "Diploma",
+    "raw_heading": "11. System commands (Diploma in programming)  (SE2001)",
+    "formula": "Final course score T = 0.05 GAA + 0.25 Qz1 + 0.3 OPPE + 0.3F + 0.1 BPTA | Final course score | T = 0.05 GAA + 0.25 Qz1 + 0.3 OPPE + 0.3F + 0.1 BPTA | OPE ET T Grade 1. Absent/In Eligible Absent/In Eligible - U Repeat entire course 2. Absent (OPE=0) Present >=35 I_OP Complete the BPT and OPE in next term; BPTs will be eligibility to write OPPE GA, quiz and ET marks will be carried over OR Repeat the entire course 3. <35 U Repeat the entire course 4 Present score< 40/100 Present >=40 I_OP Complete the BPT and OPE in next term; BPTs will be eligibility to write OPPE GA, quiz and ET marks will be carried over OR Repeat the entire course 5 <40 U Repeat the entire course 6 Absent - I_Both Redo End term exam and OPE in next term; For doing the OPE, BPTs have to be done and students have to become eligible GA, quiz will be carried over OR Repeat the entire course 7 Present Score > = 40/100 Absent - I Complete ET alone in next term; OPPE will NOT be given in this case. GA, quiz and OPPE marks will be carried over OR Repeat the entire course 8 Present Grade as per the Total score T | 8 Present Grade as per the Total score T | Grade as per the Total score T",
+    "eligibility": "Eligibility for OPPE: The average of the first three BPT >=40 /100 | Eligibility for OPPE: | Eligibility to attend the end term exam: | Eligibility to get the course grade: | Re OPPE Eligibility:",
+    "text_sample": "11. \n System \n commands \n (Diploma in programming)  (SE2001) \n Quiz 1: November  15 2026                    Quiz 2: No Quiz        End term:  January 10 2027 \n Above to be attended in person at designated centres. \n OPPE: December 20th 2026                              ReOPPE: 3rd January 2027 \n Biweekly Programming Test (BPT) Release Dates week 3, week 5, week 7, week 10 \n The deadline for the BPT assignment will be set one week after its release. \n BPT Release dates: \n BPT 1 - 16 Oct 2026 \n BPT 2 - 30 Oct 2026 \n BPT 3 - 13 Nov 2026 \n BPT 4 - 04 Dec 2026 \n BPT 4 -"
+  },
+  {
+    "name": "Application Development - 2 (Diploma in programming)",
+    "code": "CS2006",
+    "level": "Diploma",
+    "raw_heading": "12. Application Development - 2 (Diploma in programming) (CS2006)",
+    "formula": "Final course score T = 0.05 GAA + max (0.6F + 0.25max(Qz1, Qz2), 0.4F + 0.25Qz1 + 0.3Qz2) | Final course score | T = 0.05 GAA + max (0.6F + 0.25max(Qz1, Qz2),",
+    "eligibility": "Eligibility to write end term exam: Average of the best 5 out of the first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "12. Application \n Development - \n 2 (Diploma in programming) \n (CS2006) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of the best 5 out of the first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 \n weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the \n End sem exam \n Assessment Type Method Proctoring Percentage contribution Weekly assessments Weeks 1 - 11 100% objective None None Programming Assignments Weeks 1 and 2 Auto Evaluated None GAA = 5 marks Quiz 1 - November 15 2026 , Qz1 Quiz 2 - December 5 2026 , Qz2 Objective In person at TCS centers Qz1, Qz2 End Sem - January 10 2027 , F 100% Objective In person at TCS centers F"
+  },
+  {
+    "name": "Introduction to Deep Learning and Generative AI",
+    "code": "DA2001",
+    "level": "Diploma",
+    "raw_heading": "13.Introduction to Deep Learning and Generative AI (DA2001)",
+    "formula": "The calculation of Final course score is proposed as follows: | Final course score T = 0.1 GAA + 0.2 Qz1 + 0.2 Qz2 + 0.25 F + 0.1 NPPE1 + 0.15 NPPE2 | Final course score | T = 0.1 GAA + 0.2 Qz1 + 0.2 Qz2 + 0.25 F + 0.1 NPPE1 + 0.15 NPPE2",
+    "eligibility": "Eligibility to write End term exam: Average of the first 5 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write End term exam: | Eligibility to get the final course grade: Attending the end sem exam | Eligibility to get the final course grade:",
+    "text_sample": "13.Introduction to Deep Learning and Generative AI \n (DA2001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres \n Eligibility to write End term exam: Average of the first 5 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write End term exam: \n Average of the first 5 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get the final course grade: Attending the end sem exam \n Eligibility to get the final course grade: \n Attending the end sem exam \n The calculation of Final course score is proposed as follows: \n GAA = Average score in First 9 weekly graded assignments \n GAA = \n Average score in First 9 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted)"
+  },
+  {
+    "name": "Software Testing",
+    "code": "CS3002",
+    "level": "Degree",
+    "raw_heading": "1. Software Testing (CS3002)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "1. \n Software Testing \n (CS3002) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students: \n GAA = Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted)"
+  },
+  {
+    "name": "Software Engineering",
+    "code": "CS3001",
+    "level": "Degree",
+    "raw_heading": "2. Software Engineering (CS3001)",
+    "formula": "T = 0.05GAA + 0.2Qz2 + 0.4F+ 0.1GP1 + 0.1GP2 + 0.1PP + 0.05CP",
+    "eligibility": "Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End term exam AND Submission of group project (All milestones)  is mandatory for course grade AND score in group project > 0 | Eligibility to get final course grade:",
+    "text_sample": "2. \n Software Engineering \n (CS3001) \n Quiz 1: No Quiz Quiz 2: December 5 2026                End term:  January 10 2027 \n Quiz 1: No Quiz \n Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND submission of Group project Milestone [1-2] \n Eligibility to get final course grade: Attending the End term exam AND Submission of group project (All milestones)  is mandatory for course grade AND score in group project > 0 \n Eligibility to get final course grade: \n Attending the \n End term exam AND Submission of group project (All milestones)  is mandatory for course grade AND score in group project > 0 \n Overall score for eligible students: \n GAA = Average score in total 10 weekly graded assignments"
+  },
+  {
+    "name": "Deep Learning",
+    "code": "CS3004",
+    "level": "Degree",
+    "raw_heading": "3 . Deep Learning (CS3004)",
+    "formula": "T = 0.05GAA + 0.25Qz1 + 0.25Qz2 + 0.45F",
+    "eligibility": "Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "3 \n . Deep Learning \n (CS3004) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Bonus Marks: \n The average score of all (3) programming activity assignments will be used as Bonus marks. \n Maximum bonus marks will be 5. - weeks 4, 9,11 \n Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students:"
+  },
+  {
+    "name": "AI: Search Methods for Proble m Solving",
+    "code": "CS3003",
+    "level": "Degree",
+    "raw_heading": "4. AI: Search Methods for Proble m Solving (CS3003)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2 + bonus (as given below, if you pass the course)",
+    "eligibility": "Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "4. \n AI: Search Methods for Proble \n m Solving \n (CS3003) \n Academic policies \n 1. In each programming assignment, be it any course or any OPPE,  taking help from LLMs (e.g. ChatGPT, Gemini) partially or completely is considered plagiarism. \n 2. Unless explicitly permitted, do not use LLMs. Using LLMs is considered a violation of honour code. \n 2. Unless explicitly permitted, \n do not use \n LLMs. Using LLMs is considered a violation of honour code. \n 3. Students can discuss and learn from each other but the assignments are expected to be done individually based on their understanding. \n 4. Please do not share your assignments with others before the deadlines. If similarities are found between submissions, all will be penalised irrespective of who did it first and who shared it with whom. \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre"
+  },
+  {
+    "name": "Strategies for Professional Growth",
+    "code": "GN3001",
+    "level": "Degree",
+    "raw_heading": "5. Strategies for Professional Growth (GN3001)",
+    "formula": "T = Total score (out of 100) | T = 0.10*GAA + 0.25*GP + 0.30*Qz2 + 0.35*F | T =",
+    "eligibility": "Eligibility to write the final exam: Average of best 5 of the first 7 weeks' graded assignments >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end-term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "5. \n Strategies for Professional Growth \n (GN3001) \n Academic policies \n 1. In each programming assignment, be it any course or any OPPE,  taking help from LLMs (e.g. ChatGPT, Gemini) partially or completely is considered plagiarism. \n 2. Unless explicitly permitted, do not use LLMs. Using LLMs is considered a violation of honour code. \n 2. Unless explicitly permitted, \n do not use \n LLMs. Using LLMs is considered a violation of honour code. \n 3. Students can discuss and learn from each other but the assignments are expected to be done individually based on their understanding. \n 4. Please do not share your assignments with others before the deadlines. If similarities are found between submissions, all will be penalised irrespective of who did it first and who shared it with whom. \n Quiz 1: NO Quiz Quiz 2: December 5 2026                End term:  January 10 2027 \n Quiz 1: NO Quiz \n Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres."
+  },
+  {
+    "name": "Programming in C",
+    "code": "CS3005",
+    "level": "Degree",
+    "raw_heading": "6 . Programming in C (CS3005)",
+    "formula": "Final course score calculation: | T = 0.10GAA (GA+GrPAs) + 0.20Qz1 + 0.20 OPPE1 + 0.20 OPPE2 + 0.30F",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignments (objective and programming) scores >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Both the conditions below should be satisfied. | Eligibility to obtain the final course grade:",
+    "text_sample": "6 \n . \n Programming in C \n (CS3005) \n Quiz 1: November  15 2026 Quiz 2: No Quiz 2 End term:  January 10 2027 \n Quiz 1: November  15 2026 \n Quiz 2: No Quiz 2 \n End term:  January 10 2027 \n Above to be attended in person at designated centres \n For OPPE1, OPPE2 exam dates \n OPPE 1 - Sunday, November 22 , 2026 \n OPPE 2 - December 20, 2026 \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignments (objective and programming) scores >= 40/100 \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignments (objective and programming) scores >= 40/100"
+  },
+  {
+    "name": "Deep Learning for CV",
+    "code": "DA5006",
+    "level": "Degree",
+    "raw_heading": "7 . Deep Learning for CV (DA5006)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2+Bonus (Tentative) | T =",
+    "eligibility": "Eligibility to write end term exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "7 \n . \n Deep Learning for CV \n (DA5006) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students: \n GAA = Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted)"
+  },
+  {
+    "name": "Large Language Models",
+    "code": "DA5004",
+    "level": "Degree",
+    "raw_heading": "8 . Large Language Models (DA5004)",
+    "formula": "T = 0.05GAA + 0.35F + 0.3Qz1 + 0.3Qz2 + Bonus (5 marks ,if passed)",
+    "eligibility": "Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "8 \n . \n Large Language Models \n (DA5004) \n Academic policies \n 1. In each programming assignment, be it any course or any OPPE,  taking help from LLMs (e.g. ChatGPT, Gemini) partially or completely is considered plagiarism. \n 2. Unless explicitly permitted, do not use LLMs. Using LLMs is considered a violation of honour code. \n 2. Unless explicitly permitted, \n do not use \n LLMs. Using LLMs is considered a violation of honour code. \n 3. Students can discuss and learn from each other but the assignments are expected to be done individually based on their understanding. \n 4. Please do not share your assignments with others before the deadlines. If similarities are found between submissions, all will be penalised irrespective of who did it first and who shared it with whom. \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre"
+  },
+  {
+    "name": "Deep Learning Practice",
+    "code": "DA5013",
+    "level": "Degree",
+    "raw_heading": "9 . Deep Learning Practice (DA5013)",
+    "formula": "T = 0.05 GA + 0.15 Quiz 1 + 0.15 Quiz 2 + 0.15 Quiz 3 + 0.25 *((NPPE1+NPPE2+NPPE3)/3) + 0.25 Viva",
+    "eligibility": "Eligibility to get final course grade: Viva score >=40% | Eligibility to get final course grade:",
+    "text_sample": "9 \n . \n Deep Learning \n Practice \n (DA5013) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to get final course grade: Viva score >=40% \n Eligibility to get final course grade: \n Viva score >=40% \n Quiz1 - based on content taught by Prof Mitesh (Based on weeks 1-4) \n Quiz1 - based on content taught by Prof Mitesh \n (Based on weeks 1-4) \n Non-proctored programming assignment 1 - NPPE1 (Configured in the portal in week 4) \n Quiz2 - based on content taught by Prof Umesh (Based on weeks 5-8)"
+  },
+  {
+    "name": "Data Science and AI Lab",
+    "code": "DA4001",
+    "level": "Degree",
+    "raw_heading": "10. Data Science and AI Lab (DA4001)",
+    "formula": "Final Course score T =  0.05 GAA + 0.25 Quiz + 0.4 P + 0.3 V + Bonus (5 marks)",
+    "eligibility": "Eligibility to obtain the final course grade: Attending the Project Presentation AND Viva marks >= 50% | Eligibility to obtain the final course grade:",
+    "text_sample": "10. Data Science and AI Lab \n (DA4001) \n Quiz 1: No Quiz                Quiz 2: December 5 2026                End term: No EndTerm \n Quiz 1: No Quiz                Quiz 2: December 5 2026                End term: \n No EndTerm \n 1. Graded Assignments: \n Each week will contain a graded assignment based on the topics covered in that week \n 2. Quiz: The quiz will be conducted at the time of quiz 2, covering the first 8 weeks’ content. \n 2. Quiz: \n The quiz will be conducted at the time of quiz 2, covering the first 8 weeks’ content. \n 3. Group Project: \n Students will work on projects in groups. Each group is required to submit its project problem statement by Week 2 . The problem statement has to involve either Deep Learning or Generative AI and has to be approved by the course team. The project will be broken down into milestones that will be evaluated through weekly meetings. A final project presentation will be held during weeks 10 & 11 for a comprehensive evaluation of the project. \n Students will work on projects in groups. Each group is required to submit its project problem statement by Week 2 . The problem statement has to involve either Deep Learning or Generative AI and has to be approved by the course team. \n Students will work on projects in groups. Each group is required to submit its project problem statement by \n Week 2"
+  },
+  {
+    "name": "Application Development Lab",
+    "code": "CS4010",
+    "level": "Degree",
+    "raw_heading": "11 . Application Development Lab (CS4010)",
+    "formula": "Final course score T = 20% from Quiz 2 + 30% from weekly assignments (average score of first 10 weeks will be considered) + 50% from Project Viva",
+    "eligibility": "Eligibility to appear for Project Viva: | Eligibility to get final course grade: Students should appear for the Project Viva and must score at least 25 out of 50 marks in the project component. Students must pass the project viva to get a course grade",
+    "text_sample": "11 \n . Application Development Lab \n (CS4010) \n Quiz 1: No Quiz        Quiz 2: December 5 2026        End term:  No End term \n Above to be attended in person at designated centres \n Eligibility to appear for Project Viva: \n To be eligible for the final project viva, learners must satisfy the following conditions by the end of Week 8 : \n To be eligible for the final project viva, learners must satisfy the following conditions by the end of \n Week 8 \n : \n The average assignment score of first 8 weeks (week 1 - 8) assignments must be >=40 Attempt both Lab Assignments in Weeks 4 and 5. Attempt Quiz 2 \n The average assignment score of first 8 weeks (week 1 - 8) assignments must be >=40 \n Attempt both Lab Assignments in Weeks 4 and 5. \n Attempt both Lab Assignments \n in Weeks 4 and 5."
+  },
+  {
+    "name": "Big Data and Biological Networks",
+    "code": "BT4002",
+    "level": "Degree",
+    "raw_heading": "12. Big Data and Biological Networks  (BT4002)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write end term exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "12. \n Big Data and Biological Networks  (BT4002) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres \n Eligibility to write end term exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students: \n GAA = Average score in Best 8 out of first 9 weekly assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam"
+  },
+  {
+    "name": "Industry 4.0",
+    "code": "MS4001",
+    "level": "Degree",
+    "raw_heading": "13 . Industry 4.0   (MS4001)",
+    "formula": "Final Score T = 15 marks from 2 quizzes + 5 marks from Online game + 40 marks from best 2 assignments + 30 marks from ET exam + 10 marks from project",
+    "eligibility": "Eligibility to take the final exam: | Eligibility to get final course grade: Attending the end term exam",
+    "text_sample": "13 \n . Industry 4.0   (MS4001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to take the final exam: \n Submission of at least 1 out of the first three assignments - Asgn 1, Asgn 2 and Asgn 3 AND \n attending at least one of the two quizzes AND (participating the game OR Project Submission) \n attending at least one of the two quizzes AND (participating the game \n OR Project Submission) \n Eligibility to get final course grade: Attending the end term exam \n 15 marks: In center quiz – 7.5 marks for Quiz1 and 7.5 marks for Quiz 2 \n Quiz 1 on November  15, 2026 and Quiz 2 on December 5 2026 (In person at centers) \n Quiz 1 on \n November  15, 2026 \n and Quiz 2 on"
+  },
+  {
+    "name": "Mathematical Thinking",
+    "code": "MA2001",
+    "level": "Degree",
+    "raw_heading": "14 . Mathematical Thinking   (MA2001)",
+    "formula": "T = 0.1GAA + max (0.6F + 0.2max(Qz1, Qz2),  0.4F + 0.2Qz1 + 0.3Qz2)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "14 \n . \n Mathematical Thinking   (MA2001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA = Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted)"
+  },
+  {
+    "name": "MLOps (Machine Learning Operations)",
+    "code": "DA5014",
+    "level": "Degree",
+    "raw_heading": "15 . MLOps (Machine Learning Operations)  (DA5014)",
+    "formula": "T = 0.2GAA + 0.3F + 0.25 OPPE1 + 0.25 OPPE2 + Bonus (capped to 100)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "15 \n . \n MLOps (Machine Learning Operations)  (DA5014) \n Quiz 1: NA                  Quiz 2: NA                End term:  January 10 2027 \n Above to be attended in person at designated centres \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA = Average score in best 9 out of 11 weekly graded assignments \n F = score in final exam (End Term) \n OPPE1 = score in Online Proctored Programming Exam 1 (0, if not attempted) (OPPE 1- November 22nd)"
+  },
+  {
+    "name": "Mathematical Foundations of Generative AI",
+    "code": "DA5002",
+    "level": "Degree",
+    "raw_heading": "16 . Mathematical Foundations of Generative AI (DA5002)",
+    "formula": "T = 0.05*GAA + 0.4*F + 0.2*Qz1 + 0.2*Qz2 + 0.15*NPPE",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "16 \n . \n Mathematical Foundations of Generative AI \n (DA5002) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n NPPE Dates: December 11 - 14 2026 \n NPPE Dates: \n December 11 - 14 2026 \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam"
+  },
+  {
+    "name": "Speech Technology",
+    "code": "EE4001",
+    "level": "Degree",
+    "raw_heading": "17. Speech Technology  (EE4001)",
+    "formula": "T = 0.15GAA + 0.15V + 0.3F+ 0.20Qz1 + 0.20Qz2",
+    "eligibility": "Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "17. Speech Technology  (EE4001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students: \n GAA = Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n V = Viva \n F - score in End Term exam"
+  },
+  {
+    "name": "Design Thinking for Data-Driven App Development",
+    "code": "MS4002",
+    "level": "Degree",
+    "raw_heading": "18. Design Thinking for Data-Driven App Development (MS4002)",
+    "formula": "T = 0.1*GAA + 0.1*GP1 + 0.1*GP2 + 0.2*GP3 + 0.2Qz2 + 0.3*F",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of 7 weekly assignment scores >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the term-end exam AND submitting the final project, with getting more than 60/100 in the project | Eligibility to obtain the final course grade:",
+    "text_sample": "18. Design Thinking for Data-Driven App Development (MS4002) \n Academic policies \n 1. In each programming assignment, be it any course or any OPPE,  taking help from LLMs (e.g. ChatGPT, Gemini) partially or completely is considered plagiarism. \n 2. Unless explicitly permitted, do not use LLMs. Using LLMs is considered a violation of honour code. \n 2. Unless explicitly permitted, \n do not use \n LLMs. Using LLMs is considered a violation of honour code. \n 3. Students can discuss and learn from each other but the assignments are expected to be done individually based on their understanding. \n 4. Please do not share your assignments with others before the deadlines. If similarities are found between submissions, all will be penalised irrespective of who did it first and who shared it with whom. \n Quiz 1 : No Quiz 2: December 5 2026                End term:  January 10 2027 \n Quiz 1 : No \n Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of 7 weekly assignment scores >= 40/100 \n Eligibility to write the final exam:"
+  },
+  {
+    "name": "Financial Forensics",
+    "code": "MS4003",
+    "level": "Degree",
+    "raw_heading": "19 . Financial Forensics (MS4003)",
+    "formula": "T = 0.1GAA + 0.25Qz1 + 0.30GP1 + 0.35F",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "19 \n . Financial Forensics (MS4003) \n Quiz 1: November  15 2026           Quiz 2: No Quiz 2                End term:  January 10 2027 \n Above to be attended in person at designated centres \n Remote Group Project 1: \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n Project Release date along with team split: 2nd/3rd November (the first weekend after Quiz 1) \n Team Leader nomination: \n Team Finalization (after expulsion of non performing students): \n Project Submission:"
+  },
+  {
+    "name": "Introduction to Big Data",
+    "code": "DA5001",
+    "level": "Degree",
+    "raw_heading": "20. Introduction to Big Data  (DA5001)",
+    "formula": "T = 0.1 GAA + 0.3 F + 0.2 OPPE1 + 0.4 OPPE2 + Bonus | OPE1/OPE2 ET T Grade 1. Absent Absent - U 2. Absent (PE1 and PE2=0) Present >=35 I_OP Complete OPE alone in next term, GA, quiz and ET marks will be carried over OR Repeat the entire course 3. <35 U Repeat the entire course 4 Present score< 30/100 Present >=40 I_OP Redo OPE alone in next term, GA, quiz and ET marks will be carried over OR Repeat the entire course 5 <40 U Repeat the entire course 6 Absent - I_BOTH Redo End term exam and OPE alone in next term. GA, quiz will be carried over. OR Repeat the entire course 7 Present Score > 30/100 Absent - I Complete ET alone in next term; OPPE will NOT be scheduled. GA, quiz and OPPE marks will be carried over OR Repeat the entire course 8 Present Grade as per the Total score T | 8 Present Grade as per the Total score T | Grade as per the Total score T",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 | Eligibility to write the final exam: | Eligibility to get the course grade: Attending the end sem exam AND one programming exam with score in programming exam >= 40/100 | Eligibility to get the course grade:",
+    "text_sample": "20. Introduction to Big Data  (DA5001) \n Academic policies \n 1. In each programming assignment, be it any course or any OPPE,  taking help from LLMs (e.g. ChatGPT, Gemini) partially or completely is considered plagiarism. \n 2. Unless explicitly permitted, do not use LLMs. Using LLMs is considered a violation of honour code. \n 2. Unless explicitly permitted, \n do not use \n LLMs. Using LLMs is considered a violation of honour code. \n 3. Students can discuss and learn from each other but the assignments are expected to be done individually based on their understanding. \n 4. Please do not share your assignments with others before the deadlines. If similarities are found between submissions, all will be penalised irrespective of who did it first and who shared it with whom. \n Note: This course requires students to have access to link a credit card and avail $300 one time free credit available for GOOGLE CLOUD platform. If you do not have either a credit card or have availed the free Google Cloud credits, then you might have to pay to consume resources required on Google Cloud. \n Quiz 1:No Quiz                          Quiz 2: No Quiz End term: January 10, 2027 \n Quiz 1:No Quiz                          Quiz 2: \n No Quiz \n End term: January 10, 2027 \n Above to be attended in person at designated centres."
+  },
+  {
+    "name": "Linear Models with Applications",
+    "code": "MA3015",
+    "level": "Degree",
+    "raw_heading": "21 . Linear Models with Applications (MA3015)",
+    "formula": "T = 0.1 GAA + 0.25*P + max(0.35 F + 0.20 max(Qz1,Qz2) , 0.35F + 0.15Qz1 + 0.15Qz2)",
+    "eligibility": "Eligibility to attend final exam: Average of the best 5 out of the first 7 assignment scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to attend final exam: | Eligibility to get the final course grade: Attending the end sem exam | Eligibility to get the final course grade:",
+    "text_sample": "21 . \n Linear Models with Applications (MA3015) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to attend final exam: Average of the best 5 out of the first 7 assignment scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to attend final exam: \n Average of the best 5 out of the first 7 assignment scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get the final course grade: Attending the end sem exam \n Eligibility to get the final course grade: \n Attending the end sem exam \n The calculation of Final course Score is proposed as follows: \n GAA =  Average score in First 10 weekly graded assignments (Subjective and Objective) \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n P = score in the project F = score in final exam"
+  },
+  {
+    "name": "Special topics in ML (Reinforcement Learning)",
+    "code": "DA5007",
+    "level": "Degree",
+    "raw_heading": "22. Special topics in ML (Reinforcement Learning) (DA5007)",
+    "formula": "T = 0.05 GAA(autograded) + 0.25 GPA + 0.2Qz1 + 0.2Qz2 + 0.3F + BONUS",
+    "eligibility": "Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "22. Special topics in ML (Reinforcement Learning) (DA5007) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026        End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to write end term exam: \n Average of best 5 out of first 7 weekly assessments scores >= 40/100 and attending at least one of the 2 quizzes in the centre \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students: \n GAA = Average score in First 10 weekly graded assignments \n GPA = Graded Programming Assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F - score in End Term exam"
+  },
+  {
+    "name": "Corporate Finance",
+    "code": "MS3034",
+    "level": "Degree",
+    "raw_heading": "23. Corporate Finance  (MS3034)",
+    "formula": "T = 0.1GAA +  0.4F + 0.2Qz1 + 0.3Qz2",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "23. Corporate Finance  (MS3034) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA = Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam \n T = 0.1GAA +  0.4F + 0.2Qz1 + 0.3Qz2"
+  },
+  {
+    "name": "Computer Networks",
+    "code": "CS4024",
+    "level": "Degree",
+    "raw_heading": "24. Computer Networks (CS4024)",
+    "formula": "T = 0.1GAA + 0.30F + 0.25Qz1 + 0.25Qz2 + 0.1 Programming assignment",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "24. Computer Networks (CS4024) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA =Average score in 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam \n T = 0.1GAA + 0.30F + 0.25Qz1 + 0.25Qz2 + 0.1 Programming assignment"
+  },
+  {
+    "name": "Computer Systems Design",
+    "code": "CS3031",
+    "level": "Degree",
+    "raw_heading": "25. Computer Systems Design (CS3031)",
+    "formula": "T = 0.1GAA + 0.4F + 0.2Qz1 + 0.25Qz2 + 0.05 circuit verse assignment | T = 0.1GAA + 0.4F + 0.2Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "25. Computer Systems Design (CS3031) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA =Average score in 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam \n T = 0.1GAA + 0.4F + 0.2Qz1 + 0.25Qz2 + 0.05 circuit verse assignment"
+  },
+  {
+    "name": "Game Theory and Strategy",
+    "code": "MS4023",
+    "level": "Degree",
+    "raw_heading": "26. Game Theory and Strategy (MS4023)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "26. Game Theory and Strategy (MS4023) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to obtain the final course grade: Attending the end term exam \n Eligibility to obtain the final course grade: \n Attending the end term exam \n T he calculation of Final course Score T for eligible students is as follows: \n T \n he calculation of Final course Score T for eligible students is as follows: \n GAA = Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted)"
+  },
+  {
+    "name": "Algorithms for Data Science (ADS)",
+    "code": "DA5003",
+    "level": "Degree",
+    "raw_heading": "27 . Algorithms for Data Science (ADS)  (DA5003)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Q1 +  0.25Qz2 + BONUS (PA)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 2 out of the first 3 assignment scores (W2, W4, W6) >= 40/100 | Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "27 \n . \n Algorithms for Data Science (ADS)  (DA5003) \n Quiz 1: November  15 2026 Quiz 2: December 5 2026        End term:  January 10 2027 \n Quiz 1: November  15 2026 \n Quiz 2: December 5 2026        End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Theory Assignments \n Once in two weeks: W2, W4, W6, W8, W10, W12 The questions will be objective: MCQ-MSQ-NAT \n Once in two weeks: W2, W4, W6, W8, W10, W12 \n The questions will be objective: MCQ-MSQ-NAT \n Exams \n Objective: MCQ-MSQ-NAT Quiz-1, quiz-2 and end-term \n Objective: MCQ-MSQ-NAT \n Quiz-1, quiz-2 and end-term"
+  },
+  {
+    "name": "Compiler Design",
+    "code": "CS4032",
+    "level": "Degree",
+    "raw_heading": "28 . Compiler Design (CS4032)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes. | Eligibility to obtain the final course grade: Attending the end term exam",
+    "text_sample": "28 \n . \n Compiler Design \n (CS4032) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes. \n Eligibility to obtain the final course grade: Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA =Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz 2 (0, if not attempted) \n F = score in final exam \n T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2"
+  },
+  {
+    "name": "Sequential Decision Making",
+    "code": "DA6004",
+    "level": "Degree",
+    "raw_heading": "29 . Sequential Decision Making (DA6004)",
+    "formula": "Total course score T = 0.1GAA + 0.4F + 0.25Q1 +  0.25Qz2 + BONUS (PA)",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes. | Eligibility to obtain the final course grade: Attending the end term exam",
+    "text_sample": "29 \n . \n Sequential Decision Making (DA6004) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n A bove to be attended in person at designated centres. \n A \n bove to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes. \n Eligibility to obtain the final course grade: Attending the end term exam \n The calculation of Final course Score T for eligible students is as follows: \n GAA =Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz 2 (0, if not attempted) \n F = score in final exam \n PA- Programming Assignments"
+  },
+  {
+    "name": "Operating Systems",
+    "code": "CS4022",
+    "level": "Degree",
+    "raw_heading": "30 . Operating Systems (CS4022)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write end term exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes | Eligibility to write end term exam: | Eligibility to get final course grade: Attending the End sem exam | Eligibility to get final course grade:",
+    "text_sample": "30 \n . \n Operating Systems (CS4022) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write end term exam: Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to write end term exam: \n Average of the best 5 out of the first 7 weeks of weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes \n Eligibility to get final course grade: Attending the End sem exam \n Eligibility to get final course grade: \n Attending the End sem exam \n Overall score for eligible students: \n GAA = Average score in 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted)"
+  },
+  {
+    "name": "Discrete Mathematics",
+    "code": "MA3001",
+    "level": "Degree",
+    "raw_heading": "31 . Discrete Mathematics (MA3001)",
+    "formula": "T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2",
+    "eligibility": "Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes. | - Eligibility to obtain the final course grade: Attending the end term exam",
+    "text_sample": "31 \n . \n Discrete Mathematics (MA3001) \n Quiz 1: November  15 2026           Quiz 2: December 5 2026                End term:  January 10 2027 \n Above to be attended in person at designated centres. \n Eligibility to write the final exam: Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND attendance in one of the 2 quizzes. \n - Eligibility to obtain the final course grade: Attending the end term exam \n - The calculation of Final course Score T for eligible students is as follows: \n GAA =Average score in First 10 weekly graded assignments \n Qz1 = score in Quiz I (0, if not attempted) \n Qz2 = score in Quiz II (0, if not attempted) \n F = score in final exam \n T = 0.1GAA + 0.4F + 0.25Qz1 + 0.25Qz2"
+  },
+  {
+    "name": "Digital IC Design  ( EE5102 )",
+    "code": "",
+    "level": "Degree",
+    "raw_heading": "32 . Digital IC Design  ( EE5102 )",
+    "formula": "T = 0.1GAA+0.3P+max(0.3F+0.2max(Qz1,Qz2),0.3F+0.15Qz1+0.15Qz2)",
+    "eligibility": "Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "32 \n . \n Digital IC Design  ( EE5102 ) \n Quiz 1: Sunday, November 15th, 2026 Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Quiz 1: Sunday, November 15th, 2026 \n Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Above to be attended in person at designated centers. \n Prerequisites: None Corequisites : None Credits: 4 \n Prerequisites: \n None \n Corequisites \n : None \n Credits: \n 4 \n Eligibility to write the final exam:"
+  },
+  {
+    "name": "Electronic Testing and Measurement",
+    "code": "EE2105",
+    "level": "Degree",
+    "raw_heading": "33 . Electronic Testing and Measurement (EE2105)",
+    "formula": "T = 0.1GAA + max (0.6F + 0.2max(Qz1, Qz2),  0.5F + 0.2Qz1 + 0.2Qz2) (Tentative)",
+    "eligibility": "Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam Final course Score T calculation: | Eligibility to obtain the final course grade:",
+    "text_sample": "33 \n . \n Electronic Testing and Measurement (EE2105) \n Quiz 1: Sunday, November 15th, 2026 Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Quiz 1: Sunday, November 15th, 2026 \n Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Above to be attended in person at designated centers. \n Prerequisites: None Corequisites : None Credits: 4 \n Prerequisites: \n None \n Corequisites \n : None \n Credits: \n 4 \n Eligibility to write the final exam:"
+  },
+  {
+    "name": "Communication Systems",
+    "code": "EE4103",
+    "level": "Degree",
+    "raw_heading": "34 . Communication Systems (EE4103)",
+    "formula": "T = 0.1GAA + max (0.6F + 0.2max(Qz1, Qz2),  0.4F + 0.2Qz1 + 0.3Qz2)",
+    "eligibility": "Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "34 \n . \n Communication Systems (EE4103) \n Quiz 1: Sunday, November 15th, 2026 Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Quiz 1: Sunday, November 15th, 2026 \n Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Above to be attended in person at designated centers. \n Prerequisites:None Credits: 4 \n Prerequisites:None \n Credits: \n 4 \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND Attendance in one of the 2 quizzes \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 \n AND Attendance in one of the 2 quizzes"
+  },
+  {
+    "name": "Digital System Design",
+    "code": "EE2103",
+    "level": "Degree",
+    "raw_heading": "35 . Digital System Design (EE2103)",
+    "formula": "T = 0.05 GAA + max(0.6F + 0.25max(Qz1,Qz2),0.5F+0.2Qz1+0.25Qz2)",
+    "eligibility": "Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam",
+    "text_sample": "35 \n . \n Digital System Design (EE2103) \n Quiz 1: Sunday, November 15th, 2026 Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Quiz 1: Sunday, November 15th, 2026 \n Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Above to be attended in person at designated centers. \n Prerequisites: None Corequisites : None Credits: 4 \n Prerequisites: \n None \n Corequisites \n : None \n Credits: \n 4 \n Eligibility to write the final exam:"
+  },
+  {
+    "name": "Computer Organization",
+    "code": "EE2106",
+    "level": "Degree",
+    "raw_heading": "36 . Computer Organization (EE2106)",
+    "formula": "T=0.05 GAA + max(0.6F + 0.25max(Qz1,Qz2),(0.5F+0.2Qz1+0.25Qz2))",
+    "eligibility": "Eligibility to write the final exam: | Eligibility to obtain the final course grade: Attending the end term exam | Eligibility to obtain the final course grade:",
+    "text_sample": "36 \n . \n Computer Organization (EE2106) \n Quiz 1: Sunday, November 15th, 2026 Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Quiz 1: Sunday, November 15th, 2026 \n Quiz 2: Saturday, December 5th, 2026                  End Term: Sunday, January 10, 2027 \n Above to be attended in person at designated centers. \n Prerequisites: None Credits: 4 \n Prerequisites: \n None \n Credits: \n 4 \n Eligibility to write the final exam: \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100 AND Attendance in one of the 2 quizzes \n Average of the best 5 out of the first 7 weekly assignment scores >= 40/100"
+  }
+]
